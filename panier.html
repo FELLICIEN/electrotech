@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroTech - Panier</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header avec navigation -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-laptop-code"></i>
+                <span>ElectroTech</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Accueil</a></li>
+                    <li><a href="produits.html" class="nav-link"><i class="fas fa-mobile-alt"></i> Produits</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+                    <li><a href="panier.html" class="nav-link active"><i class="fas fa-shopping-cart"></i> <span
+                                class="cart-icon">Panier <span class="cart-count">0</span></span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenu de la page panier -->
+    <main class="page-content">
+        <div class="container">
+            <h2 class="section-title">Votre panier</h2>
+
+            <div class="cart-container">
+                <div class="cart-items">
+                    <h3>Articles dans votre panier</h3>
+                    <div id="cart-items-list">
+                        <!-- Articles du panier générés dynamiquement -->
+                        <p class="empty-cart-message">Votre panier est vide.</p>
+                    </div>
+                </div>
+
+                <div class="cart-summary">
+                    <h3>Récapitulatif de commande</h3>
+
+                    <div class="summary-item">
+                        <span>Sous-total</span>
+                        <span id="subtotal">0,00 FCFA</span>
+                    </div>
+
+                    <div class="summary-item">
+                        <span>Frais de livraison</span>
+                        <span>Gratuit</span>
+                    </div>
+
+                    <div class="summary-item summary-total">
+                        <span>Total</span>
+                        <span id="total">0,00 FCFA</span>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ElectroTech</h3>
+                    <p>Votre boutique en ligne pour tous vos besoins électroniques. Qualité, prix et service garantis.
+                    </p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="produits.html">Produits</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="panier.html">Panier</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Informations</h3>
+                    <ul>
+                        <li><a href="#">À propos de nous</a></li>
+                        <li><a href="#">Livraison</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions générales</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2025 ElectroTech. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

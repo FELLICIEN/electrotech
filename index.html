@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroTech - Accueil</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header avec navigation -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-laptop-code"></i>
+                <span>ElectroTech</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Accueil</a></li>
+                    <li><a href="produits.html" class="nav-link"><i class="fas fa-mobile-alt"></i> Produits</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+                    <li><a href="panier.html" class="nav-link"><i class="fas fa-shopping-cart"></i> <span
+                                class="cart-icon">Panier <span class="cart-count">0</span></span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenu de la page d'accueil -->
+    <main class="page-content">
+        <div class="container">
+            <div class="hero">
+                <h1>Bienvenue chez ElectroTech</h1>
+                <p>Découvrez les derniers gadgets électroniques aux meilleurs prix</p>
+                <a href="produits.html" class="btn">Voir les produits</a>
+            </div>
+
+            <div class="featured-products">
+                <h2 class="section-title">Produits populaires</h2>
+                <div class="products-grid">
+                    <!-- Produit 1 -->
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Smartphone" class="product-img">
+                        <div class="product-info">
+                            <h3 class="product-title">Smartphone Ultra X</h3>
+                            <p class="product-price">599,99 €</p>
+                            <div class="product-actions">
+                                <button class="btn">Détails</button>
+                                <button class="btn add-to-cart" data-id="1" data-name="Smartphone Ultra X"
+                                    data-price="599.99">Ajouter</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produit 2 -->
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Laptop" class="product-img">
+                        <div class="product-info">
+                            <h3 class="product-title">Laptop Pro 15"</h3>
+                            <p class="product-price">50 000 FCFA</p>
+                            <div class="product-actions">
+                                <button class="btn">Détails</button>
+                                <button class="btn add-to-cart" data-id="2" data-name="Laptop Pro 15"
+                                    data-price="50000">Ajouter</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produit 3 -->
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Écouteurs" class="product-img">
+                        <div class="product-info">
+                            <h3 class="product-title">Écouteurs Sans Fil</h3>
+                            <p class="product-price">20 000 FCFA</p>
+                            <div class="product-actions">
+                                <button class="btn">Détails</button>
+                                <button class="btn add-to-cart" data-id="3" data-name="Écouteurs Sans Fil"
+                                    data-price="20000">Ajouter</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produit 4 -->
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1504274066651-8d31a536b11a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Montre connectée" class="product-img">
+                        <div class="product-info">
+                            <h3 class="product-title">Montre Connectée FitPro</h3>
+                            <p class="product-price">40 000 FCFA</p>
+                            <div class="product-actions">
+                                <button class="btn">Détails</button>
+                                <button class="btn add-to-cart" data-id="4" data-name="Montre Connectée FitPro"
+                                    data-price="40000">Ajouter</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ElectroTech</h3>
+                    <p>Votre boutique en ligne pour tous vos besoins électroniques. Qualité, prix et service garantis.
+                    </p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="produits.html">Produits</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="panier.html">Panier</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Informations</h3>
+                    <ul>
+                        <li><a href="#">À propos de nous</a></li>
+                        <li><a href="#">Livraison</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions générales</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2023 ElectroTech. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
